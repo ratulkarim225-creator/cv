@@ -1,0 +1,8 @@
+{
+  "name": "Ratul Karim Portfolio",
+  "description": "Professional portfolio and academic application for Ratul Karim",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
